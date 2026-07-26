@@ -1,4 +1,4 @@
-import FitTrackerLogo from '@/components/FTComponents/FitTrackerLogo'
+import RepSetLogo from '@/components/FTComponents/RepSetLogo'
 import FTField from '@/components/FTComponents/FTField'
 import GoogleSignIn from '@/components/Auth/GoogleSignIn'
 import VerificationScreen from '@/components/Auth/VerificationScreen'
@@ -110,10 +110,10 @@ export default function Page() {
                 >
                     {/* Header Section */}
                     <View className="items-center mb-8">
-                        <FitTrackerLogo />
-                        <Text className="text-3xl font-bold text-gray-900 mb-2">FitTracker</Text>
+                        <RepSetLogo />
+                        <Text className="text-3xl font-bold text-gray-900 mb-2">RepSet</Text>
                         <Text className="text-lg text-gray-600 text-center">
-                            Track your fitness journey{'\n'}and reach your goals
+                            Your reps. Your sets.{'\n'}Your progress.
                         </Text>
                     </View>
 
@@ -184,7 +184,7 @@ export default function Page() {
                             </Link>
                         </View>
                         <Text className="text-gray-400 text-sm mt-4">
-                            Start your fitness journey today
+                            Every rep counts. Start today.
                         </Text>
                     </View>
                 </ScrollView>

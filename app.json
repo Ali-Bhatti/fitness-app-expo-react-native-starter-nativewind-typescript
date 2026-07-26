@@ -1,6 +1,6 @@
 {
   "expo": {
-    "scheme": "acme",
+    "scheme": "repset",
     "userInterfaceStyle": "light",
     "android": {
       "softwareKeyboardLayoutMode": "pan"
@@ -20,7 +20,10 @@
       "expo-secure-store",
       "expo-web-browser"
     ],
-    "name": "fit-app",
-    "slug": "fit-app"
+    "name": "RepSet",
+    "slug": "repset",
+    "ios": {
+      "bundleIdentifier": "com.repset.app"
+    }
   }
 }
